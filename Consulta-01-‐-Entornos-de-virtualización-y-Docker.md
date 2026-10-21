@@ -1,17 +1,17 @@
 ## Estudiante: Darla Armijos
 ### Pregunta 1. ¿Qué es la virtualización en informática?
-La virtualización es una tecnología que permite crear distintos entornos virtuales simulados desde una sola máquina física. A través de este proceso, los especialistas en TI pueden utilizar sus inversiones anteriores y optimizar la capacidad total de la máquina física distribuyendo los recursos que tradicionalmente están vinculados al hardware en muchos entornos diferentes.
+Se trata de una tecnología que posibilita la creación de diversos espacios virtuales simulados a partir de una única máquina física. Los expertos en TI pueden hacer uso de sus inversiones previas y mejorar la capacidad total de la máquina física al distribuir los recursos que normalmente se asocian con el hardware a través de muchos contextos diferentes, gracias a este proceso.
 
 ###  Pregunta 2. ¿Qué es Docker y para qué sirve?
-El término "Docker" se aplica a diferentes conceptos, entre los que se incluyen un proyecto de la comunidad open source y sus herramientas; Docker Inc., la principal empresa promotora del proyecto; y las herramientas que la empresa respalda formalmente. El hecho de que las tecnologías y la compañía compartan el mismo nombre puede ser confuso.
+El término "Docker" se puede aplicar a diversos conceptos, entre los que se incluyen un proyecto de la comunidad open source y sus herramientas; Docker Inc., la principal empresa promotora del proyecto; y los instrumentos que la empresa respalda formalmente. El hecho de que las tecnologías y la compañía compartan el mismo nombre puede ser confuso.
 <img width="900" height="600" alt="image" src="https://github.com/user-attachments/assets/a0f89704-b73f-40f9-b2e4-a47c0ede98f2" />
 
 ### Pregunta 3. ¿Qué es un contenedor en Docker?
-Un contenedor Docker es un componente ejecutable que encapsula aplicaciones junto con sus dependencias, lo que permite que varios contenedores compartan el núcleo del sistema operativo mientras se ejecutan como procesos aislados en el espacio de usuario.
+Un contenedor Docker es un componente ejecutable que aísla aplicaciones junto con sus dependencias, lo que permite que varios contenedores compartan el núcleo del sistema operativo mientras se ejecutan como procesos separados en el espacio del usuario.
 <img width="3000" height="3000" alt="image" src="https://github.com/user-attachments/assets/abc1a5ce-10c5-4bf2-a5a8-b27b1638c48a" />
 
 ### Pregunta 4. ¿En qué situaciones se utiliza Docker?
-Permite a los desarrolladores levantar bases de datos, servidores web u otras tecnologías en segundos sin instalar nada directamente en el sistema operativo local, permite probar nuevas versiones de software o bases de datos de forma temporal; si algo sale mal, el contenedor se elimina sin dejar rastro en el sistema.
+Facilita a los programadores la creación de bases de datos, servidores web y otras tecnologías en cuestión de segundos sin tener que instalar nada directamente en el sistema operativo local. También les posibilita probar versiones nuevas de software o bases de datos provisionalmente. Si ocurre algún error, se borra el contenedor sin dejar ningún rastro en el sistema.
 
 Bibliografia: 
 
